@@ -1,6 +1,6 @@
 {
-  "projectId": "d2f5b1b5-8cea-4881-8842-9dd5be6f1977",
-  "projectName": "P∆R∆DOX",
+  "projectId": "09cdaa76-4fab-4c74-a49a-aeab64ef9318",
+  "projectName": "drCWDugan",
   "shape": "css-tokens",
-  "note": "Not a JS component library: no package.json, no dist, no storybook, so the /design-sync converter cannot run. P∆R∆DOX is the live Claude Design project (Cory, 2026-10-27) and is far richer than this repo, so it is never mirrored from here: sync is file by file, only the files a change touches, after reading each remote file. v3 Authority is the brand (Cory, 2026-10-27)."
+  "note": "2026-12-06 (Cory): the drCWDugan design system (https://claude.ai/artifact/2DDLTKvVQHHDpZ3PKbZngF) is the one brand home; this repo syncs to it, and P∆R∆DOX is no longer the target. Not a JS component library: no package.json, no dist, no storybook, so the /design-sync converter cannot run; sync is file by file, only the files a change touches, after reading each remote file. Earlier record, 2026-10-27 (Cory): P∆R∆DOX (d2f5b1b5-8cea-4881-8842-9dd5be6f1977) was then named the live Claude Design project, never mirrored from here; v3 Authority is the brand."
 }
